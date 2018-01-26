@@ -12,12 +12,20 @@ Output in Python 2:
 Output in Python 3: 
 1.4
 
-##Python Version Program:
+## Python Version Program:
 ![](https://github.com/kalyankilaru/python-ICP/blob/master/pic1.PNG)
 
+2.Write a python program to 
+a.Take the user first name and last name and then print it in reverse order
+b.To take two numbers from user and find their quotient and remainder. Print it.
+
+## Reverse Order:
 ![](https://github.com/kalyankilaru/python-ICP/blob/master/pic2.PNG)
 
+## Quotient and Remainder
 ![](https://github.com/kalyankilaru/python-ICP/blob/master/pic3.PNG)
+
+3.Number Guess excercise
 
 ![](https://github.com/kalyankilaru/python-ICP/blob/master/pic4.PNG)
 
