@@ -1,6 +1,6 @@
 Welcome to the python-ICP wiki!
 
-1.State differences between Python 2 and Python 3 version. Write a Python program to get the Python version you are using.
+1. State differences between Python 2 and Python 3 version. Write a Python program to get the Python version you are using.
 
 The differences between python 2 and python 3 are:
 Print Function: The print function in Python 2 is replaced by print() function in Python 3.
