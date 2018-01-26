@@ -4,12 +4,20 @@ Welcome to the python-ICP wiki!
 
 The differences between python 2 and python 3 are:
 * Print Function: The print function in Python 2 is replaced by print() function in Python 3.
-* Unicode: In Python 2 implicit str type is ASCII. But in Python 3 implicit str type is Unicode.
+* Unicode: In Python 2 the implicit str type is ASCII but in Python 3 implicit str type is Unicode.
 * Division Operator: If we are porting our code or executing the python 3 code in python 2, it can be dangerous if integer division changes go unnoticed. It is preferred to use the floating value (like 7.0/5 or 7/5.0) to get the expected result when porting our code.
-
 Example: print 7 / 5
-Output in Python 2
+Output in Python 2: 
 1
-Output in Python 3
+Output in Python 3: 
 1.4
+
+![](https://github.com/kalyankilaru/python-ICP/blob/master/pic1.PNG)
+
+![](https://github.com/kalyankilaru/python-ICP/blob/master/pic2.PNG)
+
+![](https://github.com/kalyankilaru/python-ICP/blob/master/pic3.PNG)
+
+![](https://github.com/kalyankilaru/python-ICP/blob/master/pic4.PNG)
+
 
